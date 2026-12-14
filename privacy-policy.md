@@ -1,3 +1,6 @@
+---
+title: CHALLENGER Privacy Policy
+---
 # CHALLENGER – Privacy Policy
 
 **Last Updated: December 14, 2026**
