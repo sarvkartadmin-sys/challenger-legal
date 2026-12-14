@@ -1,3 +1,6 @@
+---
+title: CHALLENGER Terms and Conditions
+---
 # CHALLENGER – Terms and Conditions
 
 **Last Updated: December 14, 2026**
